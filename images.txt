@@ -1,1 +1,1 @@
-eclipse-temurin:8-jdk
+xuxueli/xxl-job-admin:2.5.0
